@@ -3,8 +3,13 @@ package org.example;
 public class MainOOP {
 
     public static void main(String[] args) {
-        Transport bmw = new Transport(150f,5000,"White",new byte[]{1,10,100,0});
+        Car bmw = new Car(150f,5000,"White",new byte[]{1,10,100,0});
 
-        Transport truck = new Transport(150f,3000,"White");
+        Truck truck = new Truck(150f,3000,"White",true);
+        truck.setloaded(true);
+        truck.getloaded();
+        truck.setloaded(false);
+        truck.getloaded();
     }
+
 }

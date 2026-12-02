@@ -7,11 +7,16 @@ public class Transport {
     private String color;
     private byte[] coordinates;
 
+    public Transport() {
+
+
+    }
+
     public Transport(float _speed,int _weight,String _color, byte[] _coordinates) {
 
-        //System.out.println("Object is created");
+        System.out.println("Object is created");
         setValues(_speed,_weight,_color,_coordinates);
-        System.out.println(getValues());
+       // System.out.println(getValues());
     }
 
     public Transport(float _speed,int _weight,String _color) {
@@ -21,7 +26,7 @@ public class Transport {
         weight =  _weight;
         color =  _color;
         coordinates = new byte[0];
-        System.out.println(getValues());
+        //System.out.println(getValues());
     }
 
 
