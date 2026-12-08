@@ -8,7 +8,27 @@ public class Truck extends Transport {
     public Truck(float speed,int weight,String color,boolean isloaded) {
         super(speed,weight,color);
 
-        System.out.println(super.getValues());
+        //System.out.println(super.getValues());
+
+}
+
+
+
+public void  setValues(float speed,int weight,String color, byte[] coordinates,boolean isloaded){
+    super.speed =  speed;
+    super.weight =  weight;
+    super.color =  color;
+    super.coordinates =  coordinates;
+    this.isloaded = isloaded;
+
+}
+
+@Override
+public String  getValues(){
+
+    String info = super.getValues();
+
+return  info +"/n"+ getloaded();
 
 }
 
@@ -17,11 +37,11 @@ public class Truck extends Transport {
         this.isloaded = isloaded;
     }
 
-    public void getloaded(){
+    public  String getloaded(){
 
         if (isloaded)
-            System.out.println("Truck is loaded!");
+            return "Truck is loaded!";
         else
-            System.out.println("Truck is NOT loaded!");
+            return "Truck is NOT loaded!";
     }
 }
