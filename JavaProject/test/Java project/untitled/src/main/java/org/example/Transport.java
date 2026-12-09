@@ -6,11 +6,34 @@ public abstract class Transport {
     protected int weight;
     protected String color;
     protected byte[] coordinates;
+    public Engine engine = new Engine();
 
-    public Transport() {
 
+    class Engine {
+
+     private  boolean isReady;
+     private int km;
+
+     public void setValues(boolean isReady,int km){
+         this.isReady = isReady;
+         this.km = km;
+     }
+
+        public void isReady(boolean isReady){
+            this.isReady = isReady;
+        }
+
+        public void info (){
+            if (this.isReady)
+                System.out.println("Engine is very good");
+            else
+                System.out.println("Engine is damage. He has already driven " + km + "km.");
+        }
 
     }
+
+    public Transport() {    }
+
 
     public Transport(float _speed,int _weight,String _color, byte[] _coordinates) {
 
