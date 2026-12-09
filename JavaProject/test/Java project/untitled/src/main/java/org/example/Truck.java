@@ -44,4 +44,14 @@ return  info +"/n"+ getloaded();
         else
             return "Truck is NOT loaded!";
     }
+
+    @Override
+    public void  moveobject(){
+        System.out.println("Object is moving");
+    }
+
+    @Override
+    public void stopobject() {
+
+    }
 }

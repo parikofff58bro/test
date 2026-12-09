@@ -8,4 +8,15 @@ public class Car extends Transport {
         setValues(_speed,_weight,_color,_coordinates);
         System.out.println(getValues());
     }
+
+    @Override
+    public void moveobject() {
+        System.out.println("Object is moving");
+    }
+
+    @Override
+    public void stopobject() {
+        System.out.println("Object is stop");
+
+    }
 }

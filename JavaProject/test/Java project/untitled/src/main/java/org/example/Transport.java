@@ -1,6 +1,6 @@
 package org.example;
 
-public class Transport {
+public abstract class Transport {
 
     protected float speed;
     protected int weight;
@@ -56,5 +56,6 @@ public class Transport {
 
     }
 
-
+    public abstract void  moveobject();
+    public abstract void  stopobject();
 }
